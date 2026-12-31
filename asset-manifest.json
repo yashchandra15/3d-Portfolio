@@ -1,0 +1,89 @@
+{
+  "assets": [
+    {
+      "file": "public/visuals/temple.webp",
+      "source": "sri-vidya-the-sacredness-of-life-1798090110226.webp",
+      "use": "Temple cinematic background",
+      "processing": "Supplied WebP copied unchanged"
+    },
+    {
+      "file": "public/visuals/portal.webp",
+      "source": "3d portfolio.mp4",
+      "use": "Frozen portal poster",
+      "processing": "Poster from the edited 1920×1080 portal film at 1.56 seconds, with corrected uppercase YASH lettering; WebP"
+    },
+    {
+      "file": "public/visuals/portal-travel.mp4",
+      "source": "3d portfolio.mp4",
+      "use": "Portal camera flight",
+      "processing": "Isolated 6.64–14.95 second segment from the supplied 1280×720 source. Frame-tracked uppercase Y and reflection correction; subtle de-noise, Lanczos 1920×1080 upscale, contrast-adaptive sharpening, gentle cool-environment grading; original 24 fps, optimized H.264, no audio. Upscaled, not native 1080p."
+    },
+    {
+      "file": "public/visuals/portal-travel-lite.mp4",
+      "source": "3d portfolio.mp4",
+      "use": "Adaptively selected lower-bandwidth portal flight",
+      "processing": "Same edited scene, 1280×720 H.264 with reduced bitrate, original 24 fps; no audio"
+    },
+    {
+      "file": "public/visuals/portal-flight-start.webp",
+      "source": "3d portfolio.mp4",
+      "use": "Exact first frame for seamless buffered portal entry",
+      "processing": "First decoded frame of the edited Full HD portal film for a matching entry dissolve; WebP"
+    },
+    {
+      "file": "public/visuals/circus.webp",
+      "source": "6b21a387b81cf036565131.mp4",
+      "use": "Circus visual without the main portfolio navigation; some original scene labels remain",
+      "processing": "Still at 0.4 seconds"
+    },
+    {
+      "file": "public/visuals/curtain-travel.mp4",
+      "source": "6b21a387b81cf036565131.mp4",
+      "use": "Curtain opening and camera flight",
+      "processing": "0.4–3.45 seconds; matches circus poster and newly settled workshop arrival; 1280px H.264; no audio"
+    },
+    {
+      "file": "public/visuals/workshop.webp",
+      "source": "6b21a387b81cf036565131.mp4",
+      "use": "Workshop still / social preview",
+      "processing": "Still at 3.4 seconds; cropped upper source HUD"
+    },
+    {
+      "file": "public/visuals/workshop-loop.mp4",
+      "source": "6b21a387b81cf036565131.mp4",
+      "use": "Workshop ambient motion",
+      "processing": "3.1–8.6 seconds; cropped upper source HUD; 1280px H.264; no audio"
+    },
+    {
+      "file": "src/components/MagicWorld.tsx",
+      "source": "Original procedural geometry and shader code",
+      "use": "Live Three.js particles, interactive workshop, lighting and generated wood texture. The frozen scene retains original crystal rings from the video rather than duplicating them with angular meshes."
+    },
+    {
+      "file": "public/favicon.svg",
+      "source": "Original vector logo",
+      "use": "Browser icon"
+    },
+    {
+      "file": "public/visuals/scene-soundtrack.m4a",
+      "source": "3d portfolio(1).mp4 (user-provided; identical to primary reference)",
+      "use": "Optional scene-synced background music",
+      "processing": "AAC stream copied without re-encoding; 30.058667 s, 48 kHz stereo, 488025 bytes; fast-start M4A. Cues defined in useSceneSoundtrack.ts. Initial playback off; no external music."
+    },
+    {
+      "file": "public/skills/*.svg",
+      "source": "Simple Icons v16.42.0, CSS3, VS Code and LinkedIn from v11.0.0; license and disclaimer bundled",
+      "use": "Recognizable tool and language marks in Technology Lab plus GitHub and LinkedIn contact cards; local SVG masks, no runtime external service."
+    },
+    {
+      "file": "src/components/LabHologram.tsx",
+      "source": "Original procedural Three.js geometry",
+      "use": "Lazy-loaded hologram, particles, orbit rings and neural links. Static/CSS fallback available."
+    }
+  ],
+  "fontSources": [
+    "@fontsource/manrope",
+    "@fontsource/cormorant-garamond"
+  ],
+  "note": "The supplied reference soundtrack is extracted separately for optional, user-activated scene music; all visual clips remain silent. No full reference video is embedded. All interactive controls are HTML; the YASH name in the portal scene is part of the supplied environmental video with the Y corrected frame-by-frame. Verify that supplied imagery can be redistributed before publishing."
+}
